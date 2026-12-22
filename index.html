@@ -231,23 +231,81 @@
 <section id="projects">
   <div class="wrap">
     <h2>Projects</h2>
-    <p class="section-lead">The first five use synthetic data that I generated, so I can share the files and check the answers.</p>
+    <p class="section-lead">The first nine use synthetic data that I generated, so I can share the files and check the answers. Sales, staff turnover and flat prices each appear in Power BI and in SQL, and the results match.</p>
+    <h3 class="group">Power BI</h3>
     <div class="projects">
 
-      <article class="project" data-tags="bi finance">
+      <article class="project wide" data-tags="bi finance">
         <img src="images/retail-power-bi.jpg" width="1000" height="625" loading="lazy" alt="Power BI page showing which factors moved gross profit, with furniture discounts highlighted">
         <div>
-          <h3>Sales went up, profit went down</h3>
+          <h4>Sales went up, profit went down</h4>
           <p>A Power BI report on a retailer that sold 2.2% more and earned less. It splits the change in profit into volume, product mix, price and cost, and traces the loss to furniture discounts.</p>
           <p class="tools">Power BI, DAX, star schema</p>
-          <p><a href="https://github.com/mohammadaghigh/retail-sales-power-bi">Code and results on GitHub</a></p>
+          <p><a href="https://github.com/mohammadaghigh/retail-sales-power-bi">Report and measures on GitHub</a></p>
         </div>
       </article>
 
-      <article class="project" data-tags="bi python">
+      <article class="project" data-tags="bi">
+        <img src="images/hr-power-bi.jpg" width="1000" height="625" loading="lazy" alt="Power BI page showing turnover by year and exit rates by year of employment and by overtime">
+        <div>
+          <h4>When do people leave, and who?</h4>
+          <p>Turnover is falling, but new employees still leave more than twice as often as those in their second year. The report also shows which department HR should talk to first, without naming anyone.</p>
+          <p class="tools">Power BI, DAX, disconnected tables</p>
+          <p><a href="https://github.com/mohammadaghigh/hr-turnover-power-bi">Report and measures on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="project" data-tags="bi">
+        <img src="images/house-prices-power-bi.jpg" width="1000" height="625" loading="lazy" alt="Power BI page comparing asking prices with similar flats, with unusual prices in orange and blue">
+        <div>
+          <h4>Is this flat too expensive?</h4>
+          <p>Price per square metre by district, building age and condition. Each of the 6,000 listings is compared with similar flats, and those more than 25% away are marked.</p>
+          <p class="tools">Power BI, DAX, calculated columns</p>
+          <p><a href="https://github.com/mohammadaghigh/house-prices-power-bi">Report and measures on GitHub</a></p>
+        </div>
+      </article>
+
+    </div>
+
+    <h3 class="group">SQL</h3>
+    <div class="projects three">
+
+      <article class="project text-only" data-tags="bi finance">
+        <div>
+          <h4>Sales and profit</h4>
+          <p>Which stores missed their target? How few products bring in 80% of profit? Do discounts sell more units? Six questions, one query each.</p>
+          <p class="tools">SQL, window functions, CTEs</p>
+          <p><a href="https://github.com/mohammadaghigh/retail-sales-sql">Queries and results on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="project text-only" data-tags="bi">
+        <div>
+          <h4>Staff turnover</h4>
+          <p>When do people leave, and does overtime play a part? Five queries that count exits per year worked, so long-serving staff do not look risky by mistake.</p>
+          <p class="tools">SQL, recursive queries</p>
+          <p><a href="https://github.com/mohammadaghigh/hr-turnover-sql">Queries and results on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="project text-only" data-tags="bi">
+        <div>
+          <h4>Flat prices</h4>
+          <p>What a missing lift or a sea view does to the price, and which listings are far from similar ones. The last query checks how often that rule is right.</p>
+          <p class="tools">SQL, medians with window functions</p>
+          <p><a href="https://github.com/mohammadaghigh/house-prices-sql">Queries and results on GitHub</a></p>
+        </div>
+      </article>
+
+    </div>
+
+    <h3 class="group">Data science and machine learning</h3>
+    <div class="projects">
+
+      <article class="project wide" data-tags="bi python">
         <img src="images/turnover.jpg" width="1000" height="625" loading="lazy" alt="Curves showing the share of new hires still employed, by overtime">
         <div>
-          <h3>When employees resign</h3>
+          <h4>When employees resign</h4>
           <p>At what point people leave, what goes with it, and what each prevented resignation would cost. Limiting overtime for newer staff costs about a quarter of a general pay rise.</p>
           <p class="tools">Python, pandas, scikit-learn, survival analysis</p>
           <p><a href="https://github.com/mohammadaghigh/employee-turnover-analysis">Code and results on GitHub</a></p>
@@ -257,7 +315,7 @@
       <article class="project" data-tags="bi python">
         <img src="images/house-prices.jpg" width="1000" height="625" loading="lazy" alt="Expected price ranges and asking prices for 45 flats">
         <div>
-          <h3>House prices as a range</h3>
+          <h4>House prices as a range</h4>
           <p>Enter the details of a flat and get a low, middle and high price. On test listings, 92% of asking prices fell inside the range. Prices outside it are flagged for a closer look.</p>
           <p class="tools">Python, scikit-learn, quantile regression</p>
           <p><a href="https://github.com/mohammadaghigh/house-price-ranges">Code and results on GitHub</a></p>
@@ -267,25 +325,21 @@
       <article class="project" data-tags="bi python">
         <img src="images/sleep.jpg" width="1000" height="625" loading="lazy" alt="Exam points lost or gained for each number of hours of sleep, compared with seven hours">
         <div>
-          <h3>What an hour of sleep is worth in an exam</h3>
+          <h4>What an hour of sleep is worth in an exam</h4>
           <p>A simple comparison blames five hours of sleep for 13 lost points. With stress, job hours and earlier grades held equal it is 4. I answered the question in both Python and R.</p>
           <p class="tools">Python, R, regression, mgcv</p>
           <p><a href="https://github.com/mohammadaghigh/sleep-and-exam-scores">Code and results on GitHub</a></p>
         </div>
       </article>
 
-      <article class="project text-only wide" data-tags="bi finance">
-        <div>
-          <h3>Eleven business questions in SQL</h3>
-          <p>Which stores missed their target? Do discounts sell more? In which year of employment do people leave? One query for each question, with the result next to it.</p>
-          <p class="tools">SQL, window functions, recursive queries</p>
-          <p><a href="https://github.com/mohammadaghigh/sql-business-questions">Queries and results on GitHub</a></p>
-        </div>
-      </article>
+    </div>
+
+    <h3 class="group">Other projects</h3>
+    <div class="projects">
 
       <article class="project text-only wide" data-tags="bi">
         <div>
-          <h3>My résumé as a Power BI report</h3>
+          <h4>My résumé as a Power BI report</h4>
           <p>A one-page report on my own career: experience by company in a waterfall chart, skills on radar charts and a custom Deneb visual, with DAX measures behind the charts.</p>
           <p class="tools">Power BI, DAX, Deneb</p>
         </div>
@@ -294,7 +348,7 @@
       <article class="project" data-tags="bi python">
         <img src="images/ds-academy.jpg" width="1000" height="625" loading="lazy" alt="Home page of the data science course, showing lesson, exercise and dataset counts in Persian">
         <div>
-          <h3>Data science course in the browser</h3>
+          <h4>Data science course in the browser</h4>
           <p>An interactive course in Persian and Turkish, from first Python lines to machine learning. Learners run Python in the page with nothing to install, and exercises are checked automatically. It includes 15 practice datasets.</p>
           <p class="tools">Python, pandas, scikit-learn, Pyodide, JavaScript</p>
         </div>
@@ -303,7 +357,7 @@
       <article class="project" data-tags="bi web">
         <img src="images/sql-academy.jpg" width="1000" height="625" loading="lazy" alt="Home page of the SQL course, showing the learning path in Persian">
         <div>
-          <h3>SQL course for Power BI users</h3>
+          <h4>SQL course for Power BI users</h4>
           <p>A Persian course of 18 lessons and 260 exercises for people who use Power BI but don’t know SQL yet. Queries run on two practice databases, sales and HR, in SQL Server or PostgreSQL syntax.</p>
           <p class="tools">SQL, SQLite in the browser, JavaScript, HTML, CSS</p>
         </div>
@@ -311,7 +365,7 @@
 
       <article class="project text-only" data-tags="web finance">
         <div>
-          <h3>Azimi Yoga subscription panel</h3>
+          <h4>Azimi Yoga subscription panel</h4>
           <p>An admin panel for a yoga video site built on WordPress. It records subscription income, charts revenue and sends a nightly report to Telegram.</p>
           <p class="tools">PHP, MySQL, WordPress</p>
           <p><a href="https://azimiyoga.ir/">Visit azimiyoga.ir</a></p>
